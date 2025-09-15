@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vintage Video Player</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Manisha's Video Player</h1>
+            <p>Experience videos in classic polaroid style</p>
+        </header>
+
+        <main class="main">
+            <div class="polaroid-frame">
+                <div class="photo-border">
+                    <div class="video-screen">
+                        <video id="vintage-video" class="video-player" controls controlslist="nodownload">
+                            <source src="./my girl template [32AC963].mp4" type="video/mp4">
+                            <source src="./my girl template [32AC963].mp4" type="video/webm">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="scan-lines"></div>
+                        <div class="vignette"></div>
+                    </div>
+                </div>
+                
+                <div class="polaroid-caption">
+                    <span class="photo-title">My Girl</span>
+                    <span class="photo-date">September 2025</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
